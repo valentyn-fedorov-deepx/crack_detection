@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Cracks']
+
+roboflow:
+  workspace: crackdataset-pm9m1
+  project: crack-segmentation-ryckv-qiq4p
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/crackdataset-pm9m1/crack-segmentation-ryckv-qiq4p/dataset/1
